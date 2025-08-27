@@ -1,0 +1,29 @@
+# Django
+*.pyc
+*__pycache__/
+db.sqlite3
+migrations/
+media/
+staticfiles/
+
+# Docker
+.env
+.dockerignore
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporários
+temp/
+tmp/
